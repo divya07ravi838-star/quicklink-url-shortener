@@ -22,5 +22,21 @@ https://url-shortener.divya07ravi838.workers.dev/
 - HTML and CSS
 
 ## Screenshots
-![Home page](desktop-home.png)
-![Mobile view](mobile-view.png)
+
+### Home page
+![Home page](src/creatinghomepage.png)
+
+### Recent links
+![Recent links](src/recentlink.png)
+
+### Copy link confirmation
+![Copied](src/copied.png)
+
+### Mobile responsive view
+![Mobile view](src/mobileresponsive.png)
+
+### KV binding in Cloudflare
+![KV binding](src/bindingurl.png)
+
+### KV namespace entries
+![KV entries](src/kv_url.png)
