@@ -352,7 +352,7 @@ footer a:hover { text-decoration: underline; }
 <body>
   <header>
     <a class="brand" href="/">🔗 QuickLink</a>
-    <a class="nav-pill" href="https://github.com" target="_blank" rel="noopener noreferrer">Source Code (GitHub)</a>
+    <a class="nav-pill" href="https://github.com/divya07ravi838-star/quicklink-url-shortener" target="_blank" rel="noopener noreferrer">Source Code (GitHub)</a>
   </header>
 
   <main>
@@ -400,7 +400,7 @@ footer a:hover { text-decoration: underline; }
 
   <footer>
     <span>Built with Cloudflare Workers &amp; KV</span>
-    <a href="https://github.com" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+    <a href="https://github.com/divya07ravi838-star/quicklink-url-shortener" target="_blank" rel="noopener noreferrer">View on GitHub</a>
   </footer>
 
   <script>
